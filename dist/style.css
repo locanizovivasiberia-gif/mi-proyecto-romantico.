@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Comic Sans MS", cursive;
+  cursor: none; /* Oculta cursor normal */
+  background: #000; /* Fondo negro de inicio */
+  height: 100vh;
+  width: 100vw;
+  touch-action: none; /* Evita zoom/scroll en móviles */
+}
